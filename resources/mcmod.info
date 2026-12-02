@@ -1,0 +1,16 @@
+{
+    "modListVersion": 2,
+    "modList": [{
+        "modid": "aspectall",
+        "name": "Aspect Index: Show All",
+        "description": "Makes Aspect Recipe Index's 'Items Containing Aspect' page list every registered item instead of only the ones you have scanned.",
+        "version": "1.0.0",
+        "mcversion": "1.7.10",
+        "url": "",
+        "updateUrl": "",
+        "authorList": ["WorkBuddy"],
+        "credits": "Patches GTNewHorizons/AspectRecipeIndex",
+        "logoFile": "",
+        "screenshots": []
+    }]
+}

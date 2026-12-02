@@ -1,0 +1,7 @@
+* text=auto
+
+# shell scripts must keep LF or bash refuses to run them on Windows checkouts
+*.sh text eol=lf
+
+*.jar binary
+*.png binary
